@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="5">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TTA Automation Report</title>
     <style>
@@ -786,15 +785,15 @@
         <!-- Stats Dashboard -->
         <div class="stats-dashboard">
             <div class="stat-card">
-                <div class="stat-value">19</div>
+                <div class="stat-value">24</div>
                 <div class="stat-label">Total Tests</div>
             </div>
             <div class="stat-card passed">
-                <div class="stat-value">7</div>
+                <div class="stat-value">8</div>
                 <div class="stat-label">Passed</div>
             </div>
             <div class="stat-card failed">
-                <div class="stat-value">12</div>
+                <div class="stat-value">16</div>
                 <div class="stat-label">Failed</div>
             </div>
             <div class="stat-card skipped">
@@ -802,11 +801,11 @@
                 <div class="stat-label">Skipped</div>
             </div>
             <div class="stat-card">
-                <div class="stat-value">36.8%</div>
+                <div class="stat-value">33.3%</div>
                 <div class="stat-label">Pass Rate</div>
             </div>
             <div class="stat-card">
-                <div class="stat-value">-1s</div>
+                <div class="stat-value">45s</div>
                 <div class="stat-label">Duration</div>
             </div>
         </div>
@@ -2091,50 +2090,102 @@ Received: [31mfalse[39m
                         </div>
                     </td>
                 </tr>
-                <tr class="test-row passed" data-test-id="running-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" data-tags="">
+                <tr class="test-row failed" data-test-id="test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" data-tags="">
                     <td class="col-sno">20</td>
                     <td class="col-suite">mobile-chrome</td>
                     <td class="col-testname">
-                        <span class="test-name-link" onclick="toggleTestDetail('running-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee')">testFail - Should trigger intentional failure for retry and screenshot testing</span>
+                        <span class="test-name-link" onclick="toggleTestDetail('test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee')">testFail - Should trigger intentional failure for retry and screenshot testing</span>
                     </td>
                     <td class="col-author">TTA-QA</td>
                     <td class="col-group">mobile-chrome</td>
                     <td class="col-tags"></td>
-                    <td class="col-file">/Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:9</td>
+                    <td class="col-file">vwo-login.spec.ts:9</td>
                     <td class="col-starttime">Apr 14, 2026, 21:21:51</td>
-                    <td class="col-endtime">Apr 14, 2026, 21:21:51</td>
-                    <td class="col-duration">0s</td>
-                    <td class="col-status"><span class="status-badge passed">Passed</span></td>
+                    <td class="col-endtime">Apr 14, 2026, 21:21:54</td>
+                    <td class="col-duration">3s</td>
+                    <td class="col-status"><span class="status-badge failed">Failed</span></td>
                     <td class="col-screenshot">
-                        N/A
+                        <a href="screenshots/screenshot_22_1.png" target="_blank" class="screenshot-link">📷 View</a>
                     </td>
                     <td class="col-video">
-                        N/A
+                        <a href="videos/video_22.webm" target="_blank" class="video-link-cell">▶️ Play</a>
                     </td>
                     <td class="col-trace">
-                        N/A
+                        <a href="traces/trace_22.zip" target="_blank" class="trace-link-cell">📁 View</a>
                     </td>
                 </tr>
-                <tr class="test-detail-row" id="detail-row-running-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" style="display: none;">
+                <tr class="test-detail-row" id="detail-row-test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" style="display: none;">
                     <td colspan="14">
-                        <div class="test-detail" id="detail-running-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee">
-                            <div class="detail-panel"></div>
+                        <div class="test-detail" id="detail-test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee">
+                            <div class="detail-panel">
+            <div class="detail-section error-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Errors
+                </div>
+                <div class="section-content">
+                    <div class="error-box">
+                        <pre class="error-message">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m</pre>
+                        <details class="stack-details"><summary>Call Stack</summary><pre class="stack-trace-content">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at /Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:16:99</pre></details>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section screenshots-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Screenshots
+                </div>
+                <div class="section-content">
+                    <div class="screenshots-grid">
+                    <div class="screenshot-item">
+                        <a href="screenshots/screenshot_22_1.png" target="_blank" class="screenshot-link">
+                            <img src="screenshots/screenshot_22_1.png" alt="screenshot" class="screenshot-preview"/>
+                        </a>
+                        <div class="screenshot-name">📎 screenshot</div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section traces-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Traces
+                </div>
+                <div class="section-content">
+                    <a href="traces/trace_22.zip" download class="trace-download">📁 trace</a>
+                </div>
+            </div>
+            <div class="detail-section videos-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Videos
+                </div>
+                <div class="section-content">
+                    <video controls class="test-video" src="videos/video_22.webm"></video>
+                    <div class="video-link"><a href="videos/video_22.webm" target="_blank">📎 video</a></div>
+                </div>
+            </div></div>
                         </div>
                     </td>
                 </tr>
-                <tr class="test-row passed" data-test-id="running-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680" data-tags="">
+                <tr class="test-row passed" data-test-id="test-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680" data-tags="">
                     <td class="col-sno">21</td>
                     <td class="col-suite">mobile-chrome</td>
                     <td class="col-testname">
-                        <span class="test-name-link" onclick="toggleTestDetail('running-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680')">should attempt login with invalid credentials using migrated Page Objects</span>
+                        <span class="test-name-link" onclick="toggleTestDetail('test-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680')">should attempt login with invalid credentials using migrated Page Objects</span>
                     </td>
                     <td class="col-author">TTA-QA</td>
                     <td class="col-group">mobile-chrome</td>
                     <td class="col-tags"></td>
-                    <td class="col-file">/Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:29</td>
+                    <td class="col-file">vwo-login.spec.ts:29</td>
                     <td class="col-starttime">Apr 14, 2026, 21:21:51</td>
-                    <td class="col-endtime">Apr 14, 2026, 21:21:51</td>
-                    <td class="col-duration">0s</td>
+                    <td class="col-endtime">Apr 14, 2026, 21:21:55</td>
+                    <td class="col-duration">4s</td>
                     <td class="col-status"><span class="status-badge passed">Passed</span></td>
                     <td class="col-screenshot">
                         N/A
@@ -2146,41 +2197,259 @@ Received: [31mfalse[39m
                         N/A
                     </td>
                 </tr>
-                <tr class="test-detail-row" id="detail-row-running-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680" style="display: none;">
+                <tr class="test-detail-row" id="detail-row-test-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680" style="display: none;">
                     <td colspan="14">
-                        <div class="test-detail" id="detail-running-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680">
+                        <div class="test-detail" id="detail-test-b39f7c55c2662b8a8c0e-5efb13b235322ff2f680">
                             <div class="detail-panel"></div>
                         </div>
                     </td>
                 </tr>
-                <tr class="test-row passed" data-test-id="running-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76" data-tags="">
+                <tr class="test-row failed" data-test-id="test-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76" data-tags="">
                     <td class="col-sno">22</td>
                     <td class="col-suite">webkit</td>
                     <td class="col-testname">
-                        <span class="test-name-link" onclick="toggleTestDetail('running-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76')">testFail - Should trigger intentional failure for retry and screenshot testing</span>
+                        <span class="test-name-link" onclick="toggleTestDetail('test-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76')">testFail - Should trigger intentional failure for retry and screenshot testing</span>
                     </td>
                     <td class="col-author">TTA-QA</td>
                     <td class="col-group">webkit</td>
                     <td class="col-tags"></td>
-                    <td class="col-file">/Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:9</td>
+                    <td class="col-file">vwo-login.spec.ts:9</td>
                     <td class="col-starttime">Apr 14, 2026, 21:21:51</td>
-                    <td class="col-endtime">Apr 14, 2026, 21:21:51</td>
-                    <td class="col-duration">0s</td>
-                    <td class="col-status"><span class="status-badge passed">Passed</span></td>
+                    <td class="col-endtime">Apr 14, 2026, 21:21:55</td>
+                    <td class="col-duration">4s</td>
+                    <td class="col-status"><span class="status-badge failed">Failed</span></td>
                     <td class="col-screenshot">
-                        N/A
+                        <a href="screenshots/screenshot_23_1.png" target="_blank" class="screenshot-link">📷 View</a>
                     </td>
                     <td class="col-video">
-                        N/A
+                        <a href="videos/video_23.webm" target="_blank" class="video-link-cell">▶️ Play</a>
                     </td>
                     <td class="col-trace">
-                        N/A
+                        <a href="traces/trace_23.zip" target="_blank" class="trace-link-cell">📁 View</a>
                     </td>
                 </tr>
-                <tr class="test-detail-row" id="detail-row-running-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76" style="display: none;">
+                <tr class="test-detail-row" id="detail-row-test-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76" style="display: none;">
                     <td colspan="14">
-                        <div class="test-detail" id="detail-running-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76">
-                            <div class="detail-panel"></div>
+                        <div class="test-detail" id="detail-test-b39f7c55c2662b8a8c0e-c2abd7e732b781bd9e76">
+                            <div class="detail-panel">
+            <div class="detail-section error-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Errors
+                </div>
+                <div class="section-content">
+                    <div class="error-box">
+                        <pre class="error-message">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m</pre>
+                        <details class="stack-details"><summary>Call Stack</summary><pre class="stack-trace-content">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at /Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:16:99</pre></details>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section screenshots-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Screenshots
+                </div>
+                <div class="section-content">
+                    <div class="screenshots-grid">
+                    <div class="screenshot-item">
+                        <a href="screenshots/screenshot_23_1.png" target="_blank" class="screenshot-link">
+                            <img src="screenshots/screenshot_23_1.png" alt="screenshot" class="screenshot-preview"/>
+                        </a>
+                        <div class="screenshot-name">📎 screenshot</div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section traces-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Traces
+                </div>
+                <div class="section-content">
+                    <a href="traces/trace_23.zip" download class="trace-download">📁 trace</a>
+                </div>
+            </div>
+            <div class="detail-section videos-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Videos
+                </div>
+                <div class="section-content">
+                    <video controls class="test-video" src="videos/video_23.webm"></video>
+                    <div class="video-link"><a href="videos/video_23.webm" target="_blank">📎 video</a></div>
+                </div>
+            </div></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr class="test-row failed" data-test-id="test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" data-tags="">
+                    <td class="col-sno">23</td>
+                    <td class="col-suite">mobile-chrome</td>
+                    <td class="col-testname">
+                        <span class="test-name-link" onclick="toggleTestDetail('test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee')">testFail - Should trigger intentional failure for retry and screenshot testing</span>
+                    </td>
+                    <td class="col-author">TTA-QA</td>
+                    <td class="col-group">mobile-chrome</td>
+                    <td class="col-tags"></td>
+                    <td class="col-file">vwo-login.spec.ts:9</td>
+                    <td class="col-starttime">Apr 14, 2026, 21:21:51</td>
+                    <td class="col-endtime">Apr 14, 2026, 21:21:57</td>
+                    <td class="col-duration">5s</td>
+                    <td class="col-status"><span class="status-badge failed">Failed</span></td>
+                    <td class="col-screenshot">
+                        <a href="screenshots/screenshot_23_1.png" target="_blank" class="screenshot-link">📷 View</a>
+                    </td>
+                    <td class="col-video">
+                        <a href="videos/video_23.webm" target="_blank" class="video-link-cell">▶️ Play</a>
+                    </td>
+                    <td class="col-trace">
+                        <a href="traces/trace_23.zip" target="_blank" class="trace-link-cell">📁 View</a>
+                    </td>
+                </tr>
+                <tr class="test-detail-row" id="detail-row-test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" style="display: none;">
+                    <td colspan="14">
+                        <div class="test-detail" id="detail-test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee">
+                            <div class="detail-panel">
+            <div class="detail-section error-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Errors
+                </div>
+                <div class="section-content">
+                    <div class="error-box">
+                        <pre class="error-message">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m</pre>
+                        <details class="stack-details"><summary>Call Stack</summary><pre class="stack-trace-content">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at /Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:16:99</pre></details>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section screenshots-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Screenshots
+                </div>
+                <div class="section-content">
+                    <div class="screenshots-grid">
+                    <div class="screenshot-item">
+                        <a href="screenshots/screenshot_23_1.png" target="_blank" class="screenshot-link">
+                            <img src="screenshots/screenshot_23_1.png" alt="screenshot" class="screenshot-preview"/>
+                        </a>
+                        <div class="screenshot-name">📎 screenshot</div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section traces-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Traces
+                </div>
+                <div class="section-content">
+                    <a href="traces/trace_23.zip" download class="trace-download">📁 trace</a>
+                </div>
+            </div>
+            <div class="detail-section videos-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Videos
+                </div>
+                <div class="section-content">
+                    <video controls class="test-video" src="videos/video_23.webm"></video>
+                    <div class="video-link"><a href="videos/video_23.webm" target="_blank">📎 video</a></div>
+                </div>
+            </div></div>
+                        </div>
+                    </td>
+                </tr>
+                <tr class="test-row failed" data-test-id="test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" data-tags="">
+                    <td class="col-sno">24</td>
+                    <td class="col-suite">mobile-chrome</td>
+                    <td class="col-testname">
+                        <span class="test-name-link" onclick="toggleTestDetail('test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee')">testFail - Should trigger intentional failure for retry and screenshot testing</span>
+                    </td>
+                    <td class="col-author">TTA-QA</td>
+                    <td class="col-group">mobile-chrome</td>
+                    <td class="col-tags"></td>
+                    <td class="col-file">vwo-login.spec.ts:9</td>
+                    <td class="col-starttime">Apr 14, 2026, 21:21:51</td>
+                    <td class="col-endtime">Apr 14, 2026, 21:21:54</td>
+                    <td class="col-duration">3s</td>
+                    <td class="col-status"><span class="status-badge failed">Failed</span></td>
+                    <td class="col-screenshot">
+                        <a href="screenshots/screenshot_24_1.png" target="_blank" class="screenshot-link">📷 View</a>
+                    </td>
+                    <td class="col-video">
+                        <a href="videos/video_24.webm" target="_blank" class="video-link-cell">▶️ Play</a>
+                    </td>
+                    <td class="col-trace">
+                        <a href="traces/trace_24.zip" target="_blank" class="trace-link-cell">📁 View</a>
+                    </td>
+                </tr>
+                <tr class="test-detail-row" id="detail-row-test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee" style="display: none;">
+                    <td colspan="14">
+                        <div class="test-detail" id="detail-test-b39f7c55c2662b8a8c0e-57a237de3ca3ef31afee">
+                            <div class="detail-panel">
+            <div class="detail-section error-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Errors
+                </div>
+                <div class="section-content">
+                    <div class="error-box">
+                        <pre class="error-message">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m</pre>
+                        <details class="stack-details"><summary>Call Stack</summary><pre class="stack-trace-content">Error: Intentional failure to trigger retry mechanism and screenshot generation
+
+[2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+Received: [31mfalse[39m
+    at /Users/promode/Documents/Selenium2PlaywrightMigration/PlaywrightMigratedFramework/src/tests/vwo-login.spec.ts:16:99</pre></details>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section screenshots-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Screenshots
+                </div>
+                <div class="section-content">
+                    <div class="screenshots-grid">
+                    <div class="screenshot-item">
+                        <a href="screenshots/screenshot_24_1.png" target="_blank" class="screenshot-link">
+                            <img src="screenshots/screenshot_24_1.png" alt="screenshot" class="screenshot-preview"/>
+                        </a>
+                        <div class="screenshot-name">📎 screenshot</div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="detail-section traces-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Traces
+                </div>
+                <div class="section-content">
+                    <a href="traces/trace_24.zip" download class="trace-download">📁 trace</a>
+                </div>
+            </div>
+            <div class="detail-section videos-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-arrow">▼</span> Videos
+                </div>
+                <div class="section-content">
+                    <video controls class="test-video" src="videos/video_24.webm"></video>
+                    <div class="video-link"><a href="videos/video_24.webm" target="_blank">📎 video</a></div>
+                </div>
+            </div></div>
                         </div>
                     </td>
                 </tr>
